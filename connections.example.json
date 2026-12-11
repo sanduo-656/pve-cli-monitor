@@ -1,0 +1,17 @@
+{
+  "interval_seconds": 60,
+  "timeout_seconds": 8,
+  "pve": true,
+  "connection_probes": [
+    {
+      "id": "tcp_frontend",
+      "protocol": "tcp",
+      "host": "127.0.0.1",
+      "port": 18080,
+      "connect_timeout_seconds": 2,
+      "guest_id": 103,
+      "guest_type": "qemu"
+    }
+  ],
+  "windows_ue": {"enabled": false, "reason": "Windows not provided; TCP is not UDP or game health"}
+}

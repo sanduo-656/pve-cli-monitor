@@ -1,0 +1,9 @@
+{
+  "interval_seconds": 60,
+  "timeout_seconds": 8,
+  "stale_after_seconds": 150,
+  "pve": true,
+  "compose": [],
+  "windows_probes": [],
+  "windows_ue": {"enabled": false}
+}

@@ -1,0 +1,8 @@
+{
+  "windows_probes": [{
+    "id": "windows_game", "guest_id": 104, "game_process": "ArenaTempServer",
+    "processes": [
+      {"name": "ArenaTempServer", "label": "UE游戏实例", "udp_port": 7777, "udp_address": "0.0.0.0"}
+    ]
+  }]
+}

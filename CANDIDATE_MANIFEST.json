@@ -1,0 +1,25 @@
+{
+  "candidate_root": "public-source",
+  "files": [
+    "LICENSE.md",
+    "README.md",
+    "screenshots/tty8-lan-status-field-sanitized.png",
+    "PUBLIC_SAFETY.md",
+    "EXCLUDED_SUMMARY.md",
+    "THIRD_PARTY_NOTICES.md",
+    "collector_service.py",
+    "monitor.py",
+    "config.example.json",
+    "compose.example.json",
+    "connections.example.json",
+    "windows.example.json",
+    "demo/windows-udp/PveUdpProbe.cs",
+    "demo/windows-udp/monitor.example.json",
+    "tests/test_colors.py",
+    "tests/test_connections.py",
+    "tests/test_dashboard.py",
+    "tests/test_monitor.py",
+    "tests/test_windows.py",
+    "tools/build_offline_bundle.ps1"
+  ]
+}

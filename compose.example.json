@@ -1,0 +1,16 @@
+{
+  "interval_seconds": 60,
+  "timeout_seconds": 15,
+  "stale_after_seconds": 150,
+  "pve": true,
+  "compose": [
+    {
+      "id": "compose_vm103",
+      "transport": "qm",
+      "guest_id": 103,
+      "project": "monitor-demo",
+      "expected_services": {"frontend": 1, "backend": 1}
+    }
+  ],
+  "windows_ue": {"enabled": false, "reason": "No Windows test guest; adapter not implemented"}
+}

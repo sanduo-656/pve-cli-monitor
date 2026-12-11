@@ -1,0 +1,8 @@
+{
+  "windows_probes": [{
+    "id": "windows_demo", "guest_id": 104, "game_process": "pve-udp-demo",
+    "processes": [
+      {"name": "pve-udp-demo", "label": "隔离UDP测试", "udp_port": 49194, "udp_address": "127.0.0.1"}
+    ]
+  }]
+}
